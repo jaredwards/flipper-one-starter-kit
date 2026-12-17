@@ -38,7 +38,7 @@ confirm() {
 
 wifi_iface() {
   # First wireless interface name (e.g. wlan0), or empty.
-  iw dev 2>/dev/null | awk '/Interface/ {print $2; exit}'
+  { iw dev 2>/dev/null || true; } | awk '/Interface/ {print $2; exit}'
 }
 
 eth_ifaces() {

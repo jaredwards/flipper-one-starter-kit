@@ -4,6 +4,8 @@
 
 **What you get:** a live map of every aircraft around you, and the actual voices of pilots and control towers as they pass overhead. No subscription, no internet. The planes are broadcasting it; you're just listening.
 
+**Run it today:** a Raspberry Pi or any Debian/Ubuntu laptop plus an RTL-SDR USB radio (about $40). No Flipper One needed yet; the same script moves over when yours arrives.
+
 This is the showpiece. It's the one that makes people say "wait, it can do *that*?"
 
 ---
