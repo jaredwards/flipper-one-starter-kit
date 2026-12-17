@@ -1,19 +1,22 @@
 # Starter Kit for Flipper One (unofficial)
 
-**Draft v0, December 2026.** Written against Flipper's public specs and standard Debian tools. Not yet tested on a real Flipper One; every recipe gets tested and updated in the week devices arrive. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
+**v0.5, December 2026.** Plain Bash on standard Debian tools, so every recipe runs today on a Raspberry Pi (Raspberry Pi OS) or a Debian/Ubuntu laptop, and moves to Flipper One unchanged. Written against Flipper's public specs; every recipe gets re-tested on a real Flipper One in the week devices arrive. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
 
-Six recipes that turn a new Flipper One into something you use every week: a travel router, a VPN home, an ad blocker, a network tester and a Wi-Fi surveyor. Each recipe is one script you run, plus a page explaining what it does and how to undo it. Recipe 7 adds an AI copilot, so any AI assistant can troubleshoot, explain and extend the kit for you.
+Six recipes that turn a Flipper One (or, today, a Raspberry Pi or Linux laptop) into something you use every week: a travel router, a VPN home, an ad blocker, a network tester and a Wi-Fi surveyor. Each recipe is one script you run, plus a page explaining what it does and how to undo it. Recipe 7 adds an AI copilot, so any AI assistant can troubleshoot, explain and extend the kit for you.
 
 ## Before you start
 
 - **Use these only on networks you own or have permission to test.** Nothing here attacks, jams or captures other people's traffic, and it should stay that way.
 - Every script needs `sudo`, explains what it's about to do, and has an `off`, `down`, `uninstall` or `--restore` path.
 - Copy the `scripts` folder to the device (USB stick, `scp`, or `git clone`), then run `chmod +x scripts/*.sh`.
+- **No Flipper One yet?** Each recipe has a "Run it today" line with the hardware it needs on a Pi or laptop.
 - Logs go to `/var/log/f1-kit.log`. Settings the kit saves live in `/etc/f1-kit/`.
 
 ---
 
 ## Recipe 1: Day one
+
+**Run it today:** any Debian, Ubuntu or Raspberry Pi OS machine.
 
 **What you get:** an up-to-date device that only you can log in to, with automatic security updates and a backup you can roll back to.
 
@@ -35,6 +38,8 @@ The script refuses to do this if no key is installed, so you can't lock yourself
 
 ## Recipe 2: Travel router
 
+**Run it today:** a Raspberry Pi 4/5 or a laptop with Wi-Fi and Ethernet, running NetworkManager (Raspberry Pi OS Bookworm and Ubuntu use it by default). `wifi-in` mode needs a second Ethernet port; a USB Ethernet adapter works.
+
 **What you get:** your laptop, phone and tablet all join *your* network with your password, wherever you are. The hotel sees one device instead of four, and recipes 3 and 4 protect everything behind it.
 
 Two ways in, depending on what the hotel gives you:
@@ -55,6 +60,8 @@ The hotspot tries 5 GHz first and falls back to 2.4 GHz if the radio or your reg
 ---
 
 ## Recipe 3: VPN home
+
+**Run it today:** any Debian, Ubuntu or Raspberry Pi OS machine.
 
 **What you get:** an encrypted tunnel from wherever you are back to your house. On sketchy Wi-Fi, all your traffic goes home first. Your home devices (NAS, cameras, Home Assistant) become reachable as if you were on the couch.
 
@@ -82,6 +89,8 @@ Want only home devices through the tunnel and everything else direct? Add `--spl
 
 ## Recipe 4: Ad blocking for everything behind it
 
+**Run it today:** the same Pi or laptop running recipe 2.
+
 **What you get:** fewer ads and trackers on every device on the travel-router network, with no app on each device.
 
 ```
@@ -97,6 +106,8 @@ If a site breaks, open the AdGuard dashboard, find the blocked request in the Qu
 ---
 
 ## Recipe 5: Network tester
+
+**Run it today:** anything with an Ethernet port.
 
 **What you get:** a report card for any wired connection, in plain English, in about 30 seconds. Good for "is it my Wi-Fi or my internet?" arguments at home.
 
@@ -118,6 +129,8 @@ The device list only runs on private home or office address ranges and only show
 ---
 
 ## Recipe 6: Wi-Fi survey
+
+**Run it today:** anything with Wi-Fi (a Pi's built-in Wi-Fi works).
 
 **What you get:** a map, in numbers, of where your Wi-Fi is strong and where it dies, plus which channel your router should use.
 
@@ -150,6 +163,8 @@ The survey is passive: it only reads the network names and signal strengths any 
 
 ## Recipe 7: Your AI copilot
 
+**Run it today:** any Debian, Ubuntu or Raspberry Pi OS machine.
+
 **What you get:** an AI assistant (Claude, ChatGPT or similar) that already knows your device and this kit, so it fixes problems and writes new recipes in the same style instead of guessing.
 
 Three pieces, in the `ai/` folder and `scripts/`:
@@ -174,4 +189,4 @@ The context file tells the assistant to stick to networks you own, give an undo 
 
 ## Updates and help
 
-Buyers get every update through 2027 by email, including fixes once Flipper OS ships and chapters for new recipes. Found a bug? Reply to the purchase email with the output of `cat /var/log/f1-kit.log`.
+Everything here is free and updated on GitHub, including fixes once Flipper OS ships. Found a bug, or ran a recipe on your Pi or laptop? Open an issue with what you ran and the output of `cat /var/log/f1-kit.log`.
