@@ -8,7 +8,7 @@ The Flipper One is a pocket Debian Linux computer built for networking: two Giga
 
 ## The $450 challenge
 
-I paid for my Flipper One on Kickstarter. The challenge: make the device pay for itself by sharing everything I learn.
+The challenge: make the Flipper One pay for itself by sharing everything I learn.
 
 **Scoreboard: $0 / $450.** When it hits $450, every supporters-first mission becomes free for everyone.
 
