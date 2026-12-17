@@ -61,7 +61,9 @@ Plain Bash on standard Debian tools, written against Flipper's published specs. 
 
 ## Gear links
 
-Gear lists in each mission may include affiliate links. I earn a commission from those, at no extra cost to you, and say so next to every link.
+Start with [GEAR.md](GEAR.md): what to grab before your Flipper One arrives, and what to skip.
+
+Gear lists may include affiliate links. As an Amazon Associate I earn from qualifying purchases, at no extra cost to you, and every page with links says so at the top.
 
 ## License
 
