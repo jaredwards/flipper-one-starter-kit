@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Showcase mission: Hear the planes overhead.
-# Recreates the trailer scene — a live map of aircraft around you, and the
+# A live map of aircraft around you, and the
 # pilots' voices as they fly over.
 #
 # Two things, from one radio:

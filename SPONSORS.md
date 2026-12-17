@@ -1,6 +1,6 @@
 # Sponsor the kit
 
-Sponsoring through GitHub Sponsors gets you new trailer missions first. Everything unlocks for everyone when the scoreboard hits $450.
+Sponsoring through GitHub Sponsors gets you new missions first. Everything unlocks for everyone when the scoreboard hits $450.
 
 | Tier | Price | For | You get |
 | --- | --- | --- | --- |

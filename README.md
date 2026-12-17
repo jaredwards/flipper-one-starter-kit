@@ -1,6 +1,6 @@
 # Starter Kit for Flipper One (unofficial)
 
-**Recreating every scene from the Flipper One trailer, one mission at a time, with the exact gear, commands and AI prompts to do it yourself.**
+**Real projects for Flipper One: the gear, the commands and the AI prompts to build each one yourself.**
 
 The Flipper One is a pocket Debian Linux computer built for networking: two Gigabit Ethernet ports, Wi-Fi, an M.2 slot for 5G, LoRa and SDR modules, and HDMI/DisplayPort out. This kit turns it into things you'll actually use: a travel router, a VPN back home, an ad blocker, a network tester, a Wi-Fi surveyor, and a live map of the planes overhead.
 
@@ -26,16 +26,16 @@ I paid for my Flipper One on Kickstarter. The challenge: make the device pay for
 
 Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the full [`GUIDE.md`](GUIDE.md).
 
-## Trailer missions
+## Missions
 
-| Trailer scene | Mission | Status |
+| Mission | What you get | Status |
 | --- | --- | --- |
-| 2:13 Hiker hears a plane overhead | [Hear the planes overhead](missions/planes.md) · watch: [Short](https://youtube.com/shorts/PcHyojkEsoE) · [full video](https://www.youtube.com/watch?v=wgRTpwV8Hpg) | Free |
-| 0:57 Wi-Fi scanner flags weak security | Audit your home Wi-Fi | Coming soon |
-| 1:52 Helicopter crew radios a snowboarder | Texts with no cell signal (LoRa + Meshtastic) | Coming soon |
-| 1:18 Hiker finds 5G where the phone had none | Signal where your phone has none | Coming soon |
-| 3:11 Hotel TV becomes a media box | Hotel TV media box | Coming soon |
-| 3:28 Home server with an SSD | Home IoT server | Coming soon |
+| [Hear the planes overhead](missions/planes.md) | A live map of the aircraft around you, plus pilot and tower voices. Watch: [Short](https://youtube.com/shorts/PcHyojkEsoE) · [full video](https://www.youtube.com/watch?v=wgRTpwV8Hpg) | Free |
+| Audit your home Wi-Fi | Find weak security settings on your own network | Coming soon |
+| Texts with no cell signal | Off-grid messaging with LoRa and Meshtastic | Coming soon |
+| Signal where your phone has none | A 5G hotspot with a better modem and antenna | Coming soon |
+| Hotel TV media box | Your own media and streaming on any HDMI screen | Coming soon |
+| Home IoT server | Home Assistant on an external SSD | Coming soon |
 
 New missions go to [sponsors](SPONSORS.md) first and unlock for everyone at $450.
 
