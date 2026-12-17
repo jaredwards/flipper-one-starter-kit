@@ -46,12 +46,14 @@ Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the fu
 | [Is there a camera in this room?](missions/camera-check.md) | Check a hotel room or rental for hidden Wi-Fi cameras in about a minute. Listen only | Free |
 | Texts with no cell signal | The network your phone can't see: off-grid texting with your own LoRa radios and Meshtastic. Runs today on a Pi or laptop | Sponsors first |
 | Audit your home Wi-Fi | Find weak security settings, like WPS, on your own network. Runs today on any Linux box with Wi-Fi | Sponsors first |
-| Watch the Watchers | Spot the license-plate cameras around you from their Bluetooth and Wi-Fi, and map them. Detect only. Runs today on a $10 ESP32 or a Linux laptop | Coming soon |
+| Watch the Watchers | Spot the license-plate cameras around you from their Bluetooth and Wi-Fi, and map them. Detect only. Runs today on a $10 ESP32 or a Linux laptop | Sponsors first |
 | Signal where your phone has none | A 5G hotspot with a better modem and antenna | Coming soon |
 | Hotel TV media box | Your own media and streaming on any HDMI screen | Coming soon |
 | Home IoT server | Home Assistant on an external SSD | Coming soon |
 
 New missions go to [sponsors](SPONSORS.md) first and unlock for everyone at $450.
+
+No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has every mission above that's ready today in one download: a printable guide, cheat sheets, AI prompts and all the scripts. It counts toward the $450 too.
 
 ## Scope
 
