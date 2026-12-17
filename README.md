@@ -30,7 +30,7 @@ Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the fu
 
 | Trailer scene | Mission | Status |
 | --- | --- | --- |
-| 2:13 Hiker hears a plane overhead | [Hear the planes overhead](missions/planes.md) · [watch the Short](https://youtube.com/shorts/PcHyojkEsoE) | Free |
+| 2:13 Hiker hears a plane overhead | [Hear the planes overhead](missions/planes.md) · watch: [Short](https://youtube.com/shorts/PcHyojkEsoE) · [full video](https://www.youtube.com/watch?v=wgRTpwV8Hpg) | Free |
 | 0:57 Wi-Fi scanner flags weak security | Audit your home Wi-Fi | Coming soon |
 | 1:52 Helicopter crew radios a snowboarder | Texts with no cell signal (LoRa + Meshtastic) | Coming soon |
 | 1:18 Hiker finds 5G where the phone had none | Signal where your phone has none | Coming soon |
