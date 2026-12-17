@@ -2,6 +2,8 @@
 
 *The trailer scene (2:13): a hiker on a mountainside screws an antenna onto the Flipper, watches a plane cross a live map, and hears the pilot through headphones as it flies over.*
 
+**Watch it first:** [the 75-second Short](https://youtube.com/shorts/PcHyojkEsoE) (AI voice, real flight data from adsb.lol).
+
 **What you get:** a live map of every aircraft around you, and the actual voices of pilots and control towers as they pass overhead. No subscription, no internet. The planes are broadcasting it; you're just listening.
 
 This is the showpiece. It's the one that makes people say "wait, it can do *that*?"
