@@ -1,0 +1,26 @@
+# SAMPLE DATA for testing f1-camfinder.sh --file. Invented networks, not a real capture.
+BSS 9c:53:22:41:0a:7e(on wlan0)
+	freq: 2437
+	signal: -48.00 dBm
+	SSID: Guest-Room-12
+	DS Parameter set: channel 6
+BSS 24:0a:c4:9f:13:52(on wlan0)
+	freq: 2412
+	signal: -41.00 dBm
+	SSID: MV480613207
+	DS Parameter set: channel 1
+BSS 84:0d:8e:2c:44:10(on wlan0)
+	freq: 2462
+	signal: -63.00 dBm
+	SSID: SmartLife-4410
+	DS Parameter set: channel 11
+BSS 3c:84:6a:11:20:9b(on wlan0)
+	freq: 5180
+	signal: -71.00 dBm
+	SSID: NETGEAR-5G
+	primary channel: 36
+BSS c0:56:e3:7a:01:22(on wlan0)
+	freq: 2437
+	signal: -77.00 dBm
+	SSID: 
+	DS Parameter set: channel 6
