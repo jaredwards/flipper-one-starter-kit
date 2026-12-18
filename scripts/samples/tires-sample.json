@@ -1,0 +1,6 @@
+{"_comment": "SAMPLE DATA for f1-tires.sh file: real public test captures from the rtl_433_tests project, decoded with rtl_433 23.11. Not our car."}
+{"time" : "@0.214172s", "model" : "Toyota", "type" : "TPMS", "id" : "fb0a43e7", "status" : 128, "pressure_PSI" : 36.750, "temperature_C" : 28.000, "mic" : "CRC"}
+{"time" : "@0.214172s", "model" : "Toyota", "type" : "TPMS", "id" : "fb0a4624", "status" : 128, "pressure_PSI" : 36.000, "temperature_C" : 24.000, "mic" : "CRC"}
+{"time" : "@0.184300s", "model" : "Ford", "type" : "TPMS", "id" : "45bb320f", "pressure_PSI" : 26.500, "moving" : 1, "learn" : 0, "code" : "6ad446", "unknown" : "00", "unknown_3" : "2", "mic" : "CHECKSUM"}
+{"time" : "@0.336340s", "model" : "Ford", "type" : "TPMS", "id" : "45bb320f", "pressure_PSI" : 26.500, "moving" : 1, "learn" : 0, "code" : "6ad446", "unknown" : "00", "unknown_3" : "2", "mic" : "CHECKSUM"}
+{"time" : "@0.475924s", "model" : "Ford", "type" : "TPMS", "id" : "45bb320f", "pressure_PSI" : 26.500, "moving" : 1, "learn" : 0, "code" : "6ad446", "unknown" : "00", "unknown_3" : "2", "mic" : "CHECKSUM"}
