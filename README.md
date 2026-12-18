@@ -38,6 +38,8 @@ The challenge: make the Flipper One pay for itself by sharing everything I learn
 
 Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the full [`GUIDE.md`](GUIDE.md).
 
+Want it on one printable page? Grab the free [Command Cheat Sheet](https://flipperkit.gumroad.com/l/cheat-sheet).
+
 ## Missions
 
 | Mission | What you get | Status |
