@@ -53,7 +53,7 @@ Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the fu
 
 New missions go to [sponsors](SPONSORS.md) first and unlock for everyone at $450.
 
-No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has every mission above that's ready today in one download: a printable guide, cheat sheets, AI prompts and all the scripts. It counts toward the $450 too.
+No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has every mission above that's ready today in one download: a printable guide, cheat sheets, AI prompts and all the scripts.
 
 ## Scope
 
