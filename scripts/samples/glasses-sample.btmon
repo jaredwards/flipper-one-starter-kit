@@ -1,0 +1,54 @@
+# SAMPLE DATA for testing f1-glasses.sh --file. Invented adverts in btmon's format, not a real capture.
+> HCI Event: LE Meta Event (0x3e) plen 38                     #41 [hci0] 3.120441
+      LE Advertising Report (0x02)
+        Num reports: 1
+        Event type: Non connectable undirected - ADV_NONCONN_IND (0x03)
+        Address type: Random (0x01)
+        Address: 4C:1E:72:9A:03:D8 (Non-Resolvable)
+        Data length: 26
+        Company: Apple, Inc. (76)
+          Type: iBeacon (2)
+        RSSI: -66 dBm (0xbe)
+> HCI Event: LE Meta Event (0x3e) plen 31                     #44 [hci0] 3.402118
+      LE Advertising Report (0x02)
+        Num reports: 1
+        Event type: Connectable undirected - ADV_IND (0x00)
+        Address type: Random (0x01)
+        Address: 6A:F3:0B:21:7C:45 (Resolvable)
+        Data length: 19
+        Flags: 0x06
+          LE General Discoverable Mode
+          BR/EDR Not Supported
+        Company: Meta Platforms Technologies, LLC (1422)
+          Data: 0217a4f1
+        RSSI: -58 dBm (0xc6)
+> HCI Event: LE Meta Event (0x3e) plen 29                     #52 [hci0] 4.881905
+      LE Advertising Report (0x02)
+        Num reports: 1
+        Event type: Connectable undirected - ADV_IND (0x00)
+        Address type: Random (0x01)
+        Address: 72:0D:5E:B4:19:A1 (Resolvable)
+        Data length: 17
+        Company: Samsung Electronics Co. Ltd. (117)
+          Data: 0042
+        RSSI: -79 dBm (0xb1)
+> HCI Event: LE Meta Event (0x3e) plen 31                     #57 [hci0] 5.230774
+      LE Advertising Report (0x02)
+        Num reports: 1
+        Event type: Connectable undirected - ADV_IND (0x00)
+        Address type: Random (0x01)
+        Address: 6A:F3:0B:21:7C:45 (Resolvable)
+        Data length: 19
+        Company: Meta Platforms Technologies, LLC (1422)
+          Data: 0217a4f1
+        RSSI: -52 dBm (0xcc)
+> HCI Event: LE Meta Event (0x3e) plen 27                     #63 [hci0] 7.015532
+      LE Advertising Report (0x02)
+        Num reports: 1
+        Event type: Connectable undirected - ADV_IND (0x00)
+        Address type: Random (0x01)
+        Address: 59:A2:C8:40:EE:13 (Resolvable)
+        Data length: 15
+        Company: Snap Inc. (962)
+          Data: 01
+        RSSI: -84 dBm (0xac)
