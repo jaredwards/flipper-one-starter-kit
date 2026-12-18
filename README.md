@@ -35,6 +35,7 @@ The challenge: make the Flipper One pay for itself by sharing everything I learn
 | AI copilot | Context file, eight prompts, and a diagnostics bundle with secrets removed | `ai/`, `scripts/f1-diag.sh` | Any Debian/Ubuntu/Pi |
 | Planes overhead | Live map of the aircraft around you | `scripts/f1-planes.sh` | Pi or laptop + an RTL-SDR USB radio (about $30-40) |
 | Camera check | Is there a hidden Wi-Fi camera in this room? Listen-only scan plus a hot/cold beeper | `scripts/f1-camfinder.sh` | Any laptop or Pi with Wi-Fi |
+| Glasses check | Are there camera glasses near you? Flags the Bluetooth adverts smart glasses send. Listen only | `scripts/f1-glasses.sh` | Any laptop or Pi with Bluetooth |
 
 Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the full [`GUIDE.md`](GUIDE.md).
 
@@ -44,6 +45,7 @@ Start with [`free/day-one-checklist.md`](free/day-one-checklist.md), then the fu
 | --- | --- | --- |
 | [Hear the planes overhead](missions/planes.md) | A live map of the aircraft around you, plus pilot and tower voices. Watch: [Short](https://youtube.com/shorts/PcHyojkEsoE) · [full video](https://www.youtube.com/watch?v=wgRTpwV8Hpg) | Free |
 | [Is there a camera in this room?](missions/camera-check.md) | Check a hotel room or rental for hidden Wi-Fi cameras in about a minute. Listen only | Free |
+| [Are camera glasses near you?](missions/glasses-check.md) | Hear the Bluetooth adverts that smart glasses send, and see which makers are close. Listen only | Free |
 | Texts with no cell signal | The network your phone can't see: off-grid texting with your own LoRa radios and Meshtastic. Runs today on a Pi or laptop | Sponsors first |
 | Audit your home Wi-Fi | Find weak security settings, like WPS, on your own network. Runs today on any Linux box with Wi-Fi | Sponsors first |
 | Watch the Watchers | Spot the license-plate cameras around you from their Bluetooth and Wi-Fi, and map them. Detect only. Runs today on a $10 ESP32 or a Linux laptop | Sponsors first |
