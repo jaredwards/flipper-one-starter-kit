@@ -28,7 +28,7 @@ set -euo pipefail
 
 # Bluetooth SIG company IDs (decimal = what btmon prints) -> label.
 # Override or extend with F1_GLASSES_IDS="427:Meta,1422:Meta Tech,..."
-DEFAULT_IDS="427:Meta Platforms,1422:Meta Platforms Technologies,3411:Luxottica (Ray-Ban Meta),962:Snap (Spectacles)"
+DEFAULT_IDS="427:Meta,1422:Meta Technologies,3411:Luxottica (Ray-Ban),962:Snap Spectacles"
 IDS="${F1_GLASSES_IDS:-$DEFAULT_IDS}"
 NEAR_DBM="${F1_NEAR_DBM:--75}"   # roughly 3-10 m indoors, 10-15 m outside
 
@@ -68,17 +68,18 @@ report() {  # stdin: mac<TAB>rssi<TAB>id -> ranked table of glasses-maker advert
     info "No glasses-maker adverts heard."
     return 0
   fi
-  printf '%-7s %-17s %-6s %s\n' "dBm" "ADDRESS" "NEAR?" "MAKER"
+  printf '%-5s %-17s %-4s %s\n' "dBm" "ADDRESS" "NEAR" "MAKER"
   # Strongest reading per address, strongest first.
   printf '%s\n' "${rows[@]}" | sort -t$'\t' -k1,1nr | awk -F'\t' '!seen[$2]++' | \
     while IFS=$'\t' read -r rssi mac lab; do
       near="no"; [ "$rssi" -ge "$NEAR_DBM" ] && near="YES"
-      printf '%-7s %-17s %-6s %s\n' "$rssi" "$mac" "$near" "$lab"
+      printf '%-5s %-17s %-4s %s\n' "$rssi" "$mac" "$near" "$lab"
     done
   echo
-  echo "NEAR = stronger than $NEAR_DBM dBm: about 3-10 m indoors."
-  echo "Addresses change every few minutes on purpose, so one pair can show up twice."
-  echo "A match means a device from that maker is close by, not that anyone is recording."
+  echo "NEAR: stronger than $NEAR_DBM dBm (3-10 m indoors)."
+  echo "Addresses rotate, so one pair can show twice."
+  echo "A match = that maker's device is close."
+  echo "It doesn't mean anyone is recording."
 }
 
 cmd_scan() {
