@@ -1,6 +1,6 @@
 # Mission: Hear your own car's tire sensors
 
-Every car sold in the US since the 2008 model year has a tire-pressure sensor (TPMS) inside each wheel. Each one radios its pressure, temperature and a **fixed ID** every time the wheels turn, unencrypted. In 2026, IMDEA Networks researchers collected over six million of these messages from more than 20,000 cars in ten weeks, with $100 radios, from more than 50 meters away ([Help Net Security, Mar 2026](https://www.helpnetsecurity.com/2026/03/03/tires-sensor-car-tracking-research/)).
+Most cars sold in the US since the 2008 model year have a tire-pressure sensor (TPMS) inside each wheel. While you drive, each one radios its pressure, temperature and a **fixed ID** every minute or so, unencrypted. (Some models work out tire pressure from wheel speed instead and have no radio sensors, so they'll stay silent here.) In 2026, IMDEA Networks researchers collected over six million of these messages from more than 20,000 cars in ten weeks, with $100 radios, from more than 50 meters away ([Help Net Security, Mar 2026](https://www.helpnetsecurity.com/2026/03/03/tires-sensor-car-tracking-research/)).
 
 This mission lets you hear **your own** car's sensors: your real tire pressures on a laptop, and a look at what your car broadcasts to anyone listening. Runs today on a Raspberry Pi or Linux laptop with an RTL-SDR (about $30-40), and on Flipper One with its planned SDR module (24-1700 MHz).
 
