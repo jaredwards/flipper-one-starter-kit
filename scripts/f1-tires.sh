@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# f1-tires.sh: Hear your own car's tire sensors. Every car sold in the US since
-# 2008 has a tire-pressure sensor in each wheel that radios its pressure,
+# f1-tires.sh: Hear your own car's tire sensors. Most cars sold in the US since
+# 2008 have a tire-pressure sensor in each wheel that radios its pressure,
 # temperature and a fixed ID. This listens with a $30-40 RTL-SDR and shows them.
 #
 #   ./f1-tires.sh listen [MINUTES] [us|eu]   listen live (315 MHz US / 433.92 MHz EU)

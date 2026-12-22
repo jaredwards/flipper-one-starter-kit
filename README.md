@@ -6,6 +6,8 @@ The Flipper One is a pocket Debian Linux computer built for networking: two Giga
 
 > Unofficial and community-made. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
 
+**Free here:** seven recipes and four missions, with scripts. **Want all seven missions in one printable guide?** The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) adds LoRa texting, the Wi-Fi report card and license-plate camera spotting.
+
 ## Run it today
 
 ```
@@ -15,12 +17,6 @@ sudo ./scripts/f1-nettest.sh --no-scan     # a plain-English report card for you
 ```
 
 That works on any Debian, Ubuntu or Raspberry Pi OS machine with an Ethernet port. Then pick a recipe below. The "Runs today on" column says what hardware it needs.
-
-## The $450 challenge
-
-The challenge: make the Flipper One pay for itself by sharing everything I learn.
-
-**Scoreboard: $0 / $450.** When it hits $450, every supporters-first mission becomes free for everyone.
 
 ## What's free (everything here)
 
@@ -59,7 +55,13 @@ Want it on one printable page? Grab the free [Command Cheat Sheet](https://flipp
 
 New missions go to [sponsors](SPONSORS.md) first and unlock for everyone at $450.
 
-No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has every mission above that's ready today in one download: a printable guide, cheat sheets, AI prompts and all the scripts.
+No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has all seven missions that are ready today in one download: a printable guide, cheat sheets, AI prompts and every script.
+
+## The $450 challenge
+
+The challenge: make the Flipper One pay for itself by sharing everything I learn.
+
+**Scoreboard: $0 / $450.** When it hits $450, every supporters-first mission becomes free for everyone.
 
 ## Scope
 
