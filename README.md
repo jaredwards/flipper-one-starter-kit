@@ -4,6 +4,8 @@
 
 The Flipper One is a pocket Debian Linux computer built for networking: two Gigabit Ethernet ports, Wi-Fi, an M.2 slot for 5G, LoRa and SDR modules, and HDMI/DisplayPort out. Every recipe here is plain Bash on standard Debian, so it already runs on a Raspberry Pi (Raspberry Pi OS) or any Debian/Ubuntu laptop. When your Flipper One arrives, the same commands move over unchanged.
 
+**New to Flipper One?** Read the [plain-English guide](https://jaredwards.github.io/flipper-one-starter-kit/): price and release date, how it differs from the Zero, specs and modules.
+
 > Unofficial and community-made. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
 
 **Free here:** seven recipes and four missions, with scripts. **Want all seven missions in one printable guide?** The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) adds LoRa texting, the Wi-Fi report card and license-plate camera spotting.
