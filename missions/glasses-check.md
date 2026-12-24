@@ -52,3 +52,7 @@ Don't confront anyone or touch their device. Ask politely, move away, or tell st
 ## Ask the AI
 
 Paste the scan output and `ai/CONTEXT.md` into any AI assistant and ask: "Which of these are most likely camera glasses, and which could be headsets or other gear?"
+
+---
+
+**Keep going:** the free [Command Cheat Sheet](https://flipperkit.gumroad.com/l/cheat-sheet) fits on one page. The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) puts this mission and six more in one printable guide.

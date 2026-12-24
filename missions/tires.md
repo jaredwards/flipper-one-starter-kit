@@ -34,3 +34,7 @@ Then roll the car a few meters (or have someone drive it past you). Sensors slee
 
 - Receive only. An RTL-SDR can't transmit, and this never sends anything.
 - Your own car. Don't log or follow other people's IDs.
+
+---
+
+**Keep going:** the free [Command Cheat Sheet](https://flipperkit.gumroad.com/l/cheat-sheet) fits on one page. The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) puts this mission and six more in one printable guide.
