@@ -6,6 +6,8 @@ The Flipper One is a pocket Debian Linux computer built for networking: two Giga
 
 **New to Flipper One?** Read the [plain-English guide](https://jaredwards.github.io/flipper-one-starter-kit/): price and release date, how it differs from the Zero, specs and modules.
 
+**Already have a Flipper Zero?** These projects cover things it can't do on its own, like mapping the planes overhead or finding your best Wi-Fi channel. They run on a Pi or laptop, not on the Zero itself. [How the two compare](https://jaredwards.github.io/flipper-one-starter-kit/flipper-one-vs-flipper-zero.html).
+
 > Unofficial and community-made. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
 
 **Free here:** seven recipes and four missions, with scripts. **Want all seven missions in one printable guide?** The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) adds LoRa texting, the Wi-Fi report card and license-plate camera spotting.
