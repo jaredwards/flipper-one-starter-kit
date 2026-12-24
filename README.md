@@ -50,22 +50,22 @@ Want it on one printable page? Grab the free [Command Cheat Sheet](https://flipp
 | [Is there a camera in this room?](missions/camera-check.md) | Check a hotel room or rental for hidden Wi-Fi cameras in about a minute. Listen only | Free |
 | [Are camera glasses near you?](missions/glasses-check.md) | Hear the Bluetooth adverts that smart glasses send, and see which makers are close. Listen only | Free |
 | [Hear your own car's tire sensors](missions/tires.md) | Your real tire pressures on a laptop, and the fixed ID your car sends to anyone listening. Receive only | Free |
-| Texts with no cell signal | The network your phone can't see: off-grid texting with your own LoRa radios and Meshtastic. Runs today on a Pi or laptop | Sponsors first |
-| Audit your home Wi-Fi | Find weak security settings, like WPS, on your own network. Runs today on any Linux box with Wi-Fi | Sponsors first |
-| Watch the Watchers | Spot the license-plate cameras around you from their Bluetooth and Wi-Fi, and map them. Detect only. Runs today on a $10 ESP32 or a Linux laptop | Sponsors first |
+| Texts with no cell signal | The network your phone can't see: off-grid texting with your own LoRa radios and Meshtastic. Runs today on a Pi or laptop | In the [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) |
+| Audit your home Wi-Fi | Find weak security settings, like WPS, on your own network. Runs today on any Linux box with Wi-Fi | In the [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) |
+| Watch the Watchers | Spot the license-plate cameras around you from their Bluetooth and Wi-Fi, and map them. Detect only. Runs today on a $10 ESP32 or a Linux laptop | In the [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) |
 | Signal where your phone has none | A 5G hotspot with a better modem and antenna | Coming soon |
 | Hotel TV media box | Your own media and streaming on any HDMI screen | Coming soon |
 | Home IoT server | Home Assistant on an external SSD | Coming soon |
 
-New missions go to [sponsors](SPONSORS.md) first and unlock for everyone at $450.
+The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has all seven missions that are ready today in one download: a printable guide, cheat sheets, AI prompts and every script.
 
-No GitHub account? The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has all seven missions that are ready today in one download: a printable guide, cheat sheets, AI prompts and every script.
+Want to leave a tip instead? See [how to support the kit](SPONSORS.md).
 
 ## The $450 challenge
 
 The challenge: make the Flipper One pay for itself by sharing everything I learn.
 
-**Scoreboard: $0 / $450.** When it hits $450, every supporters-first mission becomes free for everyone.
+**Scoreboard: $0 / $450.** When it hits $450, every mission becomes free for everyone.
 
 ## Scope
 
