@@ -90,3 +90,7 @@ how to test each.
 ## Scope
 
 This mission only ever **receives**. ADS-B is a broadcast every airliner sends deliberately, and aviation voice is a public radio service — listening is passive and, in the US, legal. The script has no transmit path at all. (If you ever want to *transmit* on aviation or amateur bands, that needs a license — a different project.)
+
+---
+
+**Keep going:** the free [Command Cheat Sheet](https://flipperkit.gumroad.com/l/cheat-sheet) fits on one page. The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) puts this mission and six more in one printable guide.

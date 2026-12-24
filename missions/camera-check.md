@@ -54,3 +54,7 @@ Don't touch it. Take a photo, leave the room, and report it to the platform and 
 ## Ask your AI
 
 Paste the `scan` output into any AI assistant with [`ai/CONTEXT.md`](../ai/CONTEXT.md) and ask: *"Which of these are likely cameras, which are likely smart plugs or TVs, and what should I check first?"*
+
+---
+
+**Keep going:** the free [Command Cheat Sheet](https://flipperkit.gumroad.com/l/cheat-sheet) fits on one page. The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) puts this mission and six more in one printable guide.
