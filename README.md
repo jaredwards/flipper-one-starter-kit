@@ -10,7 +10,7 @@ The Flipper One is a pocket Debian Linux computer built for networking: two Giga
 
 > Unofficial and community-made. Not affiliated with or endorsed by Flipper Devices Inc. "Flipper" is their trademark.
 
-**Free here:** seven recipes and four missions, with scripts. **Want all seven missions in one printable guide?** The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) adds LoRa texting, the Wi-Fi report card and license-plate camera spotting.
+**Free here:** seven recipes and five missions, with scripts. **Want seven missions in one printable guide?** The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) adds LoRa texting, the Wi-Fi report card and license-plate camera spotting.
 
 ## Run it today
 
@@ -49,6 +49,7 @@ Want it on one printable page? Grab the free [Command Cheat Sheet](https://flipp
 | [Hear the planes overhead](missions/planes.md) | A live map of the aircraft around you, plus pilot and tower voices. Watch: [Short](https://youtube.com/shorts/PcHyojkEsoE) · [full video](https://www.youtube.com/watch?v=wgRTpwV8Hpg) | Free |
 | [Is there a camera in this room?](missions/camera-check.md) | Check a hotel room or rental for hidden Wi-Fi cameras in about a minute. Listen only | Free |
 | [Are camera glasses near you?](missions/glasses-check.md) | Hear the Bluetooth adverts that smart glasses send, and see which makers are close. Listen only | Free |
+| [When does your speaker send something?](missions/speaker-check.md) | See the moment your own smart speaker sends a burst of Wi-Fi. It shows when, not what. Listen only | Free |
 | [Hear your own car's tire sensors](missions/tires.md) | Your real tire pressures on a laptop, and the fixed ID your car sends to anyone listening. Receive only | Free |
 | Texts with no cell signal | The network your phone can't see: off-grid texting with your own LoRa radios and Meshtastic. Runs today on a Pi or laptop | In the [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) |
 | Audit your home Wi-Fi | Find weak security settings, like WPS, on your own network. Runs today on any Linux box with Wi-Fi | In the [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) |
@@ -57,7 +58,7 @@ Want it on one printable page? Grab the free [Command Cheat Sheet](https://flipp
 | Hotel TV media box | Your own media and streaming on any HDMI screen | Coming soon |
 | Home IoT server | Home Assistant on an external SSD | Coming soon |
 
-The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has all seven missions that are ready today in one download: a printable guide, cheat sheets, AI prompts and every script.
+The [Field Pack](https://flipperkit.gumroad.com/l/field-pack) ($9) has seven missions in one download: a printable guide, cheat sheets, AI prompts and every script.
 
 Want to leave a tip instead? See [how to support the kit](SPONSORS.md).
 
