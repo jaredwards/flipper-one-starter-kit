@@ -7,7 +7,7 @@ Paste this whole file at the start of a chat with Claude, ChatGPT or another ass
 - Flipper One: a pocket Linux computer made for networking.
 - CPU: Rockchip RK3576 (4x Cortex-A72 + 4x Cortex-A53), roughly Raspberry Pi 5 class. Separate RP2350 microcontroller drives the screen and buttons.
 - OS: Flipper OS, based on Debian. Use `apt`, `systemctl`, `journalctl` and other standard Debian tools.
-- Networking: two Gigabit Ethernet ports, MediaTek MT7921 Wi-Fi (Wi-Fi 6 class) and Bluetooth. Optional M.2 modules: 5G modem, LoRa, SDR.
+- Networking: two Gigabit Ethernet ports, MediaTek MT7921 Wi-Fi (Wi-Fi 6 class) and Bluetooth. Optional modules (designs not final): 5G modem (M.2 slot, replaces the back cover), LoRa (RP2350 + SX1262, connects over USB, mounts on the back or on top of the 5G module), SDR (plugs into a USB port, receive only). Only the 5G module uses the single M.2 slot, so all three fit at once, but LoRa and 5G transmissions will probably interfere with SDR reception.
 - Screen: 256x144 grayscale. Most work happens over SSH or with a monitor on HDMI or USB-C.
 - It has NO Sub-GHz radio, NFC, RFID or infrared. Those are Flipper Zero features.
 
